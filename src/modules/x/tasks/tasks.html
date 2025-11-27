@@ -1,0 +1,47 @@
+<template>
+    <kd-card class={computedTasksClass} title="Client Feedback Revisions">
+        <div slot="actions">
+           <img src={sixDotsUrl} alt="dots">
+        </div>
+        <div class="card-task-content">
+            <div class="card-task-date">
+                <img src={clockUrl} alt="clock">
+                <span>08:30 am - 12:20 am</span>
+            </div>
+            <div class="card-task-main">
+                <div class="card-task-description">
+                    Description
+                </div>
+                <div class="card-task-desc">
+                    Address client feedback from the latest design review. Notify the project team members after completion.
+                </div>
+                <div class="card-task-info">
+                    <div class="card-task-profile">
+                        <template for:each={persons} for:item="person">
+                            <div key={person}  class="card-task-user-container">
+                                <img class="card-task-user" src={person} alt="user">
+                            </div>
+                        </template>
+                    </div>
+                    <div class="card-task-icons">
+                        <template if:true={showMessage}>
+                            <img src={messageUrl} alt="msg" /> {messageCount}
+                        </template>
+                        <template if:true={showAttach}>
+                            <img src={attachUrl} alt="attach" /> {attachCount}
+                        </template>
+                    </div>
+                </div>
+                <div class="card-task-progressbar">
+                    <div class="card-progressbar-info">
+                        <div class="card-progress">Task progress</div>
+                        <div class="card-progress">{progressRate}</div>
+                    </div>
+                    <div class="card-task-bar">
+                        <div class="card-task-done" style={doneWidth}></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </kd-card>
+</template>

@@ -1,0 +1,26 @@
+.border-box {
+  border-radius: 16px;
+  background: #FFF;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+}
+
+.container {
+  border: 1px solid #eee;
+}
+
+.app-container {
+  padding-block-end: 74px;
+}
+
+.text-overflow {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 768px) {
+  .app-container {
+    padding-block-start: 12px;
+    padding-block-end: 0;
+  }
+}

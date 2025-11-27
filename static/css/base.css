@@ -1,0 +1,26 @@
+body {
+    background: #FAFBFF;
+    margin: 0;
+}
+
+.bg-white {
+  background: #fff;
+}
+
+.main-container {
+  margin: 0 5vw;
+}
+
+#__kd_content__ > div {
+  min-width: unset;
+}
+
+#__kd_content__ .kd-cq-control {
+  width: 100%;
+}
+
+.text-overflow {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

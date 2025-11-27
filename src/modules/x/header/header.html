@@ -1,0 +1,41 @@
+<template>
+    <header class="navbar">
+        <kd-layout horizontal-align="spread" vertical-align="center" class="bg-white" pull-to-boundary="large">
+
+            <kd-layout-item padding="horizontal-medium">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <img src={logoUrl} alt="logo">
+                    </div>
+                </div>
+            </kd-layout-item>
+
+            <kd-layout-item flexibility="auto" padding="horizontal-medium" style="overflow: hidden">
+                <kd-tabset class="navbar-tabs" size="large" active-tab-value={currentTab} ontabchange={handleTabChange}>
+                    <template for:each={tabs} for:item="tab" value={currentTab}>
+                        <kd-tab label={tab.label} key={tab.value} value={tab.value} disabled={tab.disabled} show-error-indicator={tab.showErrorIndicator}>
+                        </kd-tab>
+                    </template>
+                </kd-tabset>
+            </kd-layout-item>
+            <kd-layout-item padding="horizontal-medium">
+                <div class="user-controls">
+                    <div class="operation-button notification-btn">
+                        <img src={natificatUrl} class="fas fa-bell"></img>
+                    </div>
+                    <div class="operation-button settings-btn">
+                        <img src={settingUrl} class="fas fa-cog"></img>
+                    </div>
+                    <div class="user-profile">
+                        <img src={avatarUrl} alt="User avatar" class="avatar">
+                        <div class="user-info">
+                            <div class="user-name">Jakob Williams</div>
+                            <div class="user-role">Designer</div>
+                        </div>
+                        <img src={dropDownUrl} alt="dropdown" class="fas fa-chevron-down"></img>
+                    </div>
+                </div>
+            </kd-layout-item>
+        </kd-layout>
+    </header>
+</template>

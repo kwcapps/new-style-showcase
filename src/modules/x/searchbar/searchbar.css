@@ -1,0 +1,37 @@
+.searchbar-container {
+  --kdds-c-input-placeholder-color: rgba(74, 85, 101, 0.50);
+  --kdds-c-input-border-focus: transparent;
+  --kdds-c-input-border-color-hover: transparent;
+  margin-block-start: 25px;
+  margin-block-end: 21px;
+  padding: 0 4px;
+  height: 68px;
+  border-radius: 16px;
+  background: #FFF;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+}
+
+.button-group {
+  padding-inline-end: 18px;
+  --kdds-c-button-text-color: #4A5565;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.search-icon {
+  padding-inline-start: 18px;
+}
+
+@media screen and (max-width: 768px) {
+  .searchbar-container {
+    margin-block-start: 0;
+    margin-block-end: 12px;
+    box-sizing: border-box;
+    height: 36px;
+  }
+
+  .search-buttons {
+    display: none;
+  }
+}

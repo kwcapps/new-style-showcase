@@ -1,0 +1,22 @@
+<template>
+    <kd-layout horizontal-align="spread" vertical-align="center" class="searchbar-container">
+        <kd-layout-item padding="horizontal-small">
+            <div class="search-icon">
+                <img src={searchIcon} alt="search icon" />
+            </div>
+        </kd-layout-item>
+        <kd-layout-item flexibility="auto" padding="horizontal-small">
+            <kd-input
+                type="text"
+                variant="borderless"
+                placeholder="Intelligent service matching based on your needs"
+            ></kd-input>
+        </kd-layout-item>
+        <kd-layout-item padding="horizontal-small" class="search-buttons">
+            <div class="button-group">
+                <img src={uploadIcon} alt="upload">
+                <img src={voiceIcon} alt="voice">
+            </div>
+        </kd-layout-item>
+    </kd-layout>
+</template>
