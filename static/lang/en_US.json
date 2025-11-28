@@ -4,7 +4,10 @@
   "header.chatai_home_page": "ChatAI Home Page",
   "header.custom_development_platform": "Custom Development Platform",
   "header.data_analysis": "Data Analysis",
-  "intelligent_service_matching": "Intelligent service matching based on your needs",
+  "header.role": "Designer",
+
+  "search.intelligent_service_matching": "Intelligent service matching based on your needs",
+  
   "card.common_tools": "Common tools",
   "card.more": "More",
   "card.hi_good_morning": "Hi, good morning",

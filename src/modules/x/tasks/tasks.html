@@ -1,5 +1,5 @@
 <template>
-    <kd-card class={computedTasksClass} title="Client Feedback Revisions">
+    <kd-card class={computedTasksClass} title={client_feedback_revisions}>
         <div slot="actions">
            <img src={sixDotsUrl} alt="dots">
         </div>
@@ -13,7 +13,7 @@
                     Description
                 </div>
                 <div class="card-task-desc">
-                    Address client feedback from the latest design review. Notify the project team members after completion.
+                    {client_feedback_description}
                 </div>
                 <div class="card-task-info">
                     <div class="card-task-profile">
@@ -34,7 +34,7 @@
                 </div>
                 <div class="card-task-progressbar">
                     <div class="card-progressbar-info">
-                        <div class="card-progress">Task progress</div>
+                        <div class="card-progress">{task_progress}</div>
                         <div class="card-progress">{progressRate}</div>
                     </div>
                     <div class="card-task-bar">

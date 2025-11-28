@@ -4,7 +4,10 @@
   "header.chatai_home_page": "ChatAI 首页",
   "header.custom_development_platform": "定制化开发平台",
   "header.data_analysis": "数据分析",
-  "card.intelligent_service_matching": "基于您的需求智能匹配服务",
+  "header.role": "设计师",
+
+  "search.intelligent_service_matching": "基于您的需求智能匹配服务",
+
   "card.common_tools": "常用工具",
   "card.more": "更多",
   "card.hi_good_morning": "您好，早上好",

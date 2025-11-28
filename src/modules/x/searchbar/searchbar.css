@@ -19,6 +19,10 @@
   gap: 28px;
 }
 
+.button-group > img {
+  cursor: pointer;
+}
+
 .search-icon {
   padding-inline-start: 18px;
 }

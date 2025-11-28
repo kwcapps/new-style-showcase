@@ -3,7 +3,7 @@ import { CURRENT_USER } from '@/utils/constants';
 import { getImageUrl } from '@/utils/common';
 import KDMultiLang from '../multiLang/multiLang';
 
-export default class App extends KDMultiLang {
+export default class KDHeader extends KDMultiLang {
     @api instanceId;
 
     tabLabel1;
@@ -11,6 +11,9 @@ export default class App extends KDMultiLang {
     tabLabel3;
     tabLabel4;
     tabLabel5;
+
+    role = 'Designer';
+
     currentTab = '';
     tabs = [];
     currentUser = CURRENT_USER;
@@ -48,6 +51,7 @@ export default class App extends KDMultiLang {
             this.tabLabel3 = getLangMsg('header.chatai_home_page');
             this.tabLabel4 = getLangMsg('header.custom_development_platform');
             this.tabLabel5 = getLangMsg('header.data_analysis');
+            this.role = getLangMsg('header.role');
             this.tabs = (new Array(5).fill('a')).map((item, index) => ({
                 label: this[`tabLabel${index + 1}`],
                 value: this[`tabLabel${index + 1}`]

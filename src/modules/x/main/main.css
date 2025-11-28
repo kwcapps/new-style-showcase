@@ -541,7 +541,7 @@
         
         .news-banner {
             height: 120px;
-            /* background: linear-gradient(135deg, #4096ff, #7cb305); */
+            background: linear-gradient(135deg, #4096ff, #7cb305);
             display: flex;
             align-items: center;
             justify-content: center;
