@@ -13,7 +13,8 @@
             <kd-layout-item flexibility="auto" padding="horizontal-medium" style="overflow: hidden">
                 <kd-tabset class="navbar-tabs" size="large" active-tab-value={currentTab} ontabchange={handleTabChange}>
                     <template for:each={tabs} for:item="tab" value={currentTab}>
-                        <kd-tab label={tab.label} key={tab.value} value={tab.value} disabled={tab.disabled} show-error-indicator={tab.showErrorIndicator}>
+                        <kd-tab label={tab.label} key={tab.value} value={tab.value} disabled={tab.disabled}
+                            show-error-indicator={tab.showErrorIndicator}>
                         </kd-tab>
                     </template>
                 </kd-tabset>

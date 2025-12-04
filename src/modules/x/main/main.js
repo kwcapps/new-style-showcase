@@ -1,4 +1,4 @@
-import { KingdeeElement, api, track } from '@kdcloudjs/kwc';
+import { api, track } from '@kdcloudjs/kwc';
 import { getImageUrl } from '../../../utils/common';
 import { toolBg } from './images';
 import KDMultiLang from '../multiLang/multiLang.js';
@@ -25,6 +25,7 @@ const person5 = getImageUrl('images/person5.png');
 export default class KDMain extends KDMultiLang {
     @api instanceId;
 
+    // 国际化相关词条 start
     common_tools;
     more;
     hi_good_morning;
@@ -54,6 +55,7 @@ export default class KDMain extends KDMultiLang {
     kwc_live_announcement;
     enterprise_comprehensive_training;
     understanding_environmental_impact;
+    // 国际化相关词条 end
 
     @track sortOptions = sortOptions;
     @track dateOptions = dateOptions;
@@ -123,6 +125,13 @@ export default class KDMain extends KDMultiLang {
         return `background-image: url(${bgUrl})`;
     }
 
+    get arrowIconToken() {
+        const leftArrowGray = getImageUrl('images/left-arrow-gray.svg');
+        const rightArrowGray = getImageUrl('images/right-arrow-gray.svg');
+        return `--kdds-arrow-left: url(${leftArrowGray}); --kdds-arrow-right: url(${rightArrowGray});`;
+    }
+
+    // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
         if (this.ctx) {

@@ -9,10 +9,6 @@
   --kdds-c-card-body-padding-bottom: 16px;
 }
 
-.tasks-container.task-theme-primary {
-  
-}
-
 .tasks-container.task-theme-normal {
   --kdds-c-card-background: linear-gradient(180deg, rgba(242, 246, 255, 0.60) 0%, rgba(242, 246, 255, 0.80) 100%);
 }
@@ -90,10 +86,6 @@
   width: 100%;
   border-radius: 100%;
   object-fit: contain;
-}
-
-.tasks-container .card-task-progressbar {
-
 }
 
 .tasks-container .card-task-bar {

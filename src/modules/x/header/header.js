@@ -1,5 +1,4 @@
 import { api } from '@kdcloudjs/kwc';
-import { CURRENT_USER } from '@/utils/constants';
 import { getImageUrl } from '@/utils/common';
 import KDMultiLang from '../multiLang/multiLang';
 
@@ -16,7 +15,6 @@ export default class KDHeader extends KDMultiLang {
 
     currentTab = '';
     tabs = [];
-    currentUser = CURRENT_USER;
 
     handleTabChange = (value) => {
         this.currentTab = value;
@@ -42,6 +40,7 @@ export default class KDHeader extends KDMultiLang {
         return getImageUrl('images/setting.svg');
     }
 
+    // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
         if (this.ctx) {
@@ -56,7 +55,6 @@ export default class KDHeader extends KDMultiLang {
                 label: this[`tabLabel${index + 1}`],
                 value: this[`tabLabel${index + 1}`]
             }));
-            console.log('tabs: ', this.tabs);
         }
     }
 }

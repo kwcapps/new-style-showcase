@@ -75,6 +75,7 @@ const getInstanceId = (m) => `${m.pageId}${CONNECTOR}${m.key}`;
     };
     if (!KDApi) { return; }
     // 注册自定义组件
+    // 这里需要配置成自定义控件的方案id
     KDApi.register('kwc_demo', MyComponent, {
         isMulLang: true
     });

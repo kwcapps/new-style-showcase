@@ -1,7 +1,7 @@
 <template>
     <kd-card class={computedTasksClass} title={client_feedback_revisions}>
         <div slot="actions">
-           <img src={sixDotsUrl} alt="dots">
+            <img src={sixDotsUrl} alt="dots">
         </div>
         <div class="card-task-content">
             <div class="card-task-date">
@@ -18,12 +18,12 @@
                 <div class="card-task-info">
                     <div class="card-task-profile">
                         <template for:each={persons} for:item="person">
-                            <div key={person}  class="card-task-user-container">
+                            <div key={person} class="card-task-user-container">
                                 <img class="card-task-user" src={person} alt="user">
                             </div>
                         </template>
                     </div>
-                    <div class="card-task-icons">
+                    <div class="card-task-icons text-overflow">
                         <template if:true={showMessage}>
                             <img src={messageUrl} alt="msg" /> {messageCount}
                         </template>

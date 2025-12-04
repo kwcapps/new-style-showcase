@@ -16,7 +16,7 @@ export default class KDSearchbar extends KDMultiLang {
     get voiceIcon() {
         return getImageUrl('images/voice.svg');
     }
-
+    // 国际化词条初始化
     connectedCallback() {
         super.connectedCallback();
 
@@ -24,6 +24,5 @@ export default class KDSearchbar extends KDMultiLang {
             const { getLangMsg } = this.ctx;
             this.placeholder = getLangMsg('search.intelligent_service_matching');
         }
-
     }
 }
