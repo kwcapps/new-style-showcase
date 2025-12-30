@@ -23,6 +23,9 @@
   "card.filter": "Filter",
   "card.client_feedback_revisions": "Client Feedback Revisions",
   "card.client_feedback_description": "Address client feedback from the latest design review. Notify the project team members after completion.",
+  "card.client_feedback_description1": "Address client feedback from the latest design review. Notify the project team members after completion.",
+  "card.client_feedback_description2": "Create a mood board for the upcoming project.",
+  "card.client_feedback_description3": "Make small changes to the UI.And provide screenshots to the software developers",
   "card.task_progress": "Task progress",
   "card.design_mood_board": "Design Mood Board",
   "card.design_mood_board_description": "Create a mood board for the upcoming project.",
@@ -36,5 +39,6 @@
   "card.news_updates": "News & Updates",
   "card.kwc_live_announcement": "KWC is now officially live!",
   "card.enterprise_comprehensive_training": "Enterprise Comprehensive Training",
-  "card.understanding_environmental_impact": "Understanding Environmental Impact"
+  "card.understanding_environmental_impact": "Understanding Environmental Impact",
+  "card.description": "Description"
 }

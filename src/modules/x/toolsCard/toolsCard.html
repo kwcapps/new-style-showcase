@@ -1,0 +1,39 @@
+<template>
+    <div class="card-wrapper tools-container">
+        <div class="card-bg" style={toolBgStyle}></div>
+        <kd-card class="card-container" title={commonTools}>
+            <div slot="actions" class="actions-container">
+                <kd-button variant="text">{more}</kd-button>
+                <kd-icon icon-name="kdfont-xiayiyue"></kd-icon>
+            </div>
+            <div class="card-content">
+                <div class="card-content-header">
+                    <div>
+                        <div class="card-content-title">
+                            <span>{hiGoodMorning}</span>
+                            <img src={sunUrl} alt="sun"></img>
+                        </div>
+                        <div class="card-content-subtitle">
+                            {agentIntro}
+                        </div>
+                    </div>
+                    <div class="card-content-arrow">
+                        <kd-icon icon-name="kdfont-xiayiyue"></kd-icon>
+                    </div>
+                </div>
+                <div class="card-content-tools">
+                    <template for:each={tools} for:item="tool" for:index="index">
+                        <div class="card-content-tool" key={tool.iconUrl}>
+                            <div class="card-content-tool-img">
+                                <img src={tool.iconUrl}>
+                            </div>
+                            <div class="card-content-tool-name">
+                                {tool.name}
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </kd-card>
+    </div>
+</template>

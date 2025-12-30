@@ -1,0 +1,204 @@
+/* Main Layout */
+:host {
+  --kdds-c-card-body-padding-horizontal: 24px;
+  --kdds-c-card-header-padding-vertical: 24px;
+  --kdds-c-card-body-padding-bottom: 24px;
+  --kdds-c-input-border-radius: 8px;
+}
+
+/* Card Styles */
+.card-container {
+  --kdds-c-card-body-text-color: #4a5565;
+  --kdds-c-card-text-line-height: 1rem;
+  --kdds-c-card-header-padding-horizontal: 24px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #4A5565;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  display: block;
+  height: 412px;
+}
+
+.card-wrapper .card-bg {
+  position: absolute;
+  top: 50px;
+  left: 0px;
+  width: 108px;
+  height: 108px;
+  z-index: 99;
+  background-repeat: no-repeat;
+  background-size: 108px 108px;
+}
+
+.card-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  border-radius: 10.874px;
+  box-shadow: 0 0.68px 2.039px 0 rgba(0, 0, 0, 0.10), 0 0.68px 1.359px -0.68px rgba(0, 0, 0, 0.10);
+}
+
+.card-container .actions-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+  color: #2B7FFF;
+  cursor: pointer;
+}
+
+/* Card Content */
+.card-content .card-content-arrow {
+  --kdds-c-button-text-color: #BCC7E0;
+  text-align: right;
+  flex-grow: 0 !important;
+  cursor: pointer;
+}
+
+.card-content .card-content-title {
+  margin-block-end: 9px;
+  color: #000;
+  font-size: 20px;
+  line-height: 26px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card-content .card-content-subtitle {
+  color: #55658A;
+  font-size: 12px;
+  line-height: 14px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  word-break: break-all;
+}
+
+.card-content .card-content-header {
+  padding: 17px 12px 21px 104px;
+  margin-block-end: 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  height: 98px;
+  border-radius: 16px;
+  background: linear-gradient(167deg, #FFEDF1 1.27%, #F0F2FF 98.76%);
+  box-sizing: border-box;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+}
+
+.card-content .card-content-header > div {
+  width: 100%;
+  flex: 1;
+}
+
+/* Card Content Tools */
+.card-content-tools {
+  display: flex;
+  align-items: center;
+  gap: 18px 34px;
+  flex-wrap: wrap;
+}
+
+.card-content-tool {
+  width: calc(50% - 17px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+  background: linear-gradient(95deg, #F2F9FF 0%, #F0F2FF 100%);
+}
+
+.card-content-tool-img {
+  font-size: 0;
+  border-radius: 12px;
+  line-height: 1;
+}
+
+.card-content-tool-img > img {
+  width: 48px;
+  height: 48px;
+}
+
+.card-content-tool-name {
+  padding-inline-end: 8px;
+  color: #08083C;
+  font-size: 14px;
+  line-height: 16px;
+  display: inline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .card-container {
+    height: auto;
+    --kdds-c-card-body-padding-horizontal: 12px;
+    --kdds-c-card-header-padding-vertical: 8px;
+    --kdds-c-card-header-padding-horizontal: 12px;
+    --kdds-c-card-body-padding-bottom: 12px;
+  }
+  
+  .card-content .card-content-header {
+    margin-block-end: 12px;
+    padding: 12px 12px 12px 90px;
+    height: 88px;
+  }
+
+  .card-wrapper .card-bg {
+    width: 72px;
+    height: 72px;
+    top: 24px;
+    left: 18px;
+    background-size: 72px 72px;
+  }
+
+  .card-content .card-content-title {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .card-content .card-content-subtitle {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .card-content-tool-img > img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .card-content-tool-name {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+  }
+
+  .card-content-tools {
+    overflow: hidden;
+    position: relative;
+    gap: 10px 8px;
+  }
+
+  .card-content-tools::after {
+    content: '';
+    position: absolute;
+    bottom: 8px;
+  }
+
+  .card-content-tool {
+    width: calc(50% - 4px);
+    height: 32px;
+  }
+}

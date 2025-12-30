@@ -1,0 +1,146 @@
+/* Performance Section */
+.card-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  border-radius: 10.874px;
+  box-shadow: 0 0.68px 2.039px 0 rgba(0, 0, 0, 0.10), 0 0.68px 1.359px -0.68px rgba(0, 0, 0, 0.10);
+}
+
+.card-wrapper .card-container {
+  --kdds-c-card-body-text-color: #4a5565;
+  --kdds-c-card-text-line-height: 1rem;
+  --kdds-c-card-header-padding-horizontal: 24px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #4A5565;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  display: block;
+  height: 412px;
+}
+
+.performance-filters {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.filter-select {
+  width: 86px !important;
+  font-size: 14px;
+  color: #1d2129;
+  cursor: pointer;
+}
+
+.performance-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-item {
+  padding-inline-start: 22px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.stat-item:last-of-type::before {
+  background: #FF8904;
+}
+
+.stat-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 12px;
+  background-color: #51A2FF;;
+  border-radius: 4px;
+}
+
+.stat-value {
+  color: #101828;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.stat-label {
+  color: #364153;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.stat-change {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+  
+.positive {
+  color: #00C950;
+}
+
+.up {
+  color: #FF6900;
+}
+
+.chart-container {
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding-top: 24px;
+  padding-bottom: 16px;
+  gap: 4px;
+  position: relative;
+  box-sizing: content-box;
+}
+
+.chart-bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30px;
+}
+
+.chart-bar {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  transition: height 0.3s ease;
+}
+
+.bar-completed {
+  background-color: #6E72FF;
+  border-radius: 10px 10px 0 0;
+}
+
+.bar-progress {
+  background-color: #FF854D;;
+}
+
+.chart-bar-group.active .bar-completed {
+  background-color: #4B4CF5;
+}
+
+.chart-bar-group.active .bar-progress {
+  background-color: #FF5F1F;
+}
+
+.chart-label {
+  font-size: 12px;
+  color: #6A7282;
+}

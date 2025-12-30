@@ -1,5 +1,5 @@
 <template>
-    <kd-card class={computedTasksClass} title={client_feedback_revisions}>
+    <kd-card class={computedTasksClass} title={clientFeedbackRevisions}>
         <div slot="actions">
             <img src={sixDotsUrl} alt="dots">
         </div>
@@ -10,10 +10,10 @@
             </div>
             <div class="card-task-main">
                 <div class="card-task-description">
-                    Description
+                    {description}
                 </div>
                 <div class="card-task-desc">
-                    {client_feedback_description}
+                    {clientFeedbackDescription}
                 </div>
                 <div class="card-task-info">
                     <div class="card-task-profile">
@@ -28,13 +28,13 @@
                             <img src={messageUrl} alt="msg" /> {messageCount}
                         </template>
                         <template if:true={showAttach}>
-                            <img src={attachUrl} alt="attach" /> {attachCount}
+                            <kd-icon icon-name="kdfont-fujian"></kd-icon> {attachCount}
                         </template>
                     </div>
                 </div>
                 <div class="card-task-progressbar">
                     <div class="card-progressbar-info">
-                        <div class="card-progress">{task_progress}</div>
+                        <div class="card-progress">{taskProgress}</div>
                         <div class="card-progress">{progressRate}</div>
                     </div>
                     <div class="card-task-bar">

@@ -22,7 +22,9 @@
   "card.sort_by": "排序方式",
   "card.filter": "筛选",
   "card.client_feedback_revisions": "客户反馈修改",
-  "card.client_feedback_description": "处理最新设计评审中的客户反馈，完成后通知项目组成员。",
+  "card.client_feedback_description1": "处理最新设计评审中的客户反馈，完成后通知项目组成员。",
+  "card.client_feedback_description2": "为即将启动的项目创建设计灵感板。",
+  "card.client_feedback_description3": "对界面进行细节调整，并向软件开发人员提供截图。",
   "card.task_progress": "任务进度",
   "card.design_mood_board": "设计灵感板",
   "card.design_mood_board_description": "为即将启动的项目创建设计灵感板。",
@@ -36,5 +38,6 @@
   "card.news_updates": "新闻动态",
   "card.kwc_live_announcement": "KWC 正式上线啦！",
   "card.enterprise_comprehensive_training": "企业综合培训",
-  "card.understanding_environmental_impact": "了解环境影响"
+  "card.understanding_environmental_impact": "了解环境影响",
+  "card.description": "描述"
 }

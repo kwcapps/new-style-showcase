@@ -41,6 +41,7 @@
   color: #4A5565;
   font-size: 12px;
   line-height: 20px;
+  min-height: 40px;
   overflow: hidden;
   display: -webkit-box;
   -webkit-box-orient: vertical;

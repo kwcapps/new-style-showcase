@@ -1,0 +1,61 @@
+<template>
+    <div class="card-wrapper">
+        <kd-card class="card-container" title={performance}>
+            <div slot="actions" class="performance-filters">
+                <kd-select value={dateValue} class="filter-select" options={dateOptions}
+                    placeholder="Select time range"></kd-select>
+            </div>
+            <div>
+                <div class="performance-stats">
+                    <div class="stat-item">
+                        <div class="stat-label text-overflow">{tasksCompleted}</div>
+                        <div class="stat-info">
+                            <div class="stat-value text-overflow">8 tasks</div>
+                            <div class="stat-change positive">+14.2%</div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label text-overflow">{tasksInProgress}</div>
+                        <div class="stat-info">
+                            <div class="stat-value text-overflow">5 tasks</div>
+                            <div class="stat-change up">+12.3%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <div class="chart-bar-group">
+                        <div class="chart-bar bar-progress" style="height: 60px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 40px;"></div>
+                        <div class="chart-label">May</div>
+                    </div>
+                    <div class="chart-bar-group">
+                        <div class="chart-bar bar-progress" style="height: 70px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 50px;"></div>
+                        <div class="chart-label">Jun</div>
+                    </div>
+                    <div class="chart-bar-group active">
+                        <div class="chart-bar bar-progress" style="height: 100px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 60px;"></div>
+                        <div class="chart-label">Jul</div>
+                    </div>
+                    <div class="chart-bar-group">
+                        <div class="chart-bar bar-progress" style="height: 75px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 45px;"></div>
+                        <div class="chart-label">Aug</div>
+                    </div>
+                    <div class="chart-bar-group">
+                        <div class="chart-bar bar-progress" style="height: 80px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 55px;"></div>
+                        <div class="chart-label">Sep</div>
+                    </div>
+                    <div class="chart-bar-group">
+                        <div class="chart-bar bar-progress" style="height: 50px;"></div>
+                        <div class="chart-bar bar-completed" style="height: 40px;"></div>
+                        <div class="chart-label">Oct</div>
+                    </div>
+                </div>
+            </div>
+        </kd-card>
+    </div>
+</template>

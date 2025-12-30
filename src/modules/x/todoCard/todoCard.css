@@ -1,0 +1,99 @@
+/* Card Styles */
+.card-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  border-radius: 10.874px;
+  box-shadow: 0 0.68px 2.039px 0 rgba(0, 0, 0, 0.10), 0 0.68px 1.359px -0.68px rgba(0, 0, 0, 0.10);
+}
+
+.card-wrapper .card-container {
+  --kdds-c-card-body-text-color: #4a5565;
+  --kdds-c-card-text-line-height: 1rem;
+  --kdds-c-card-header-padding-horizontal: 24px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #4A5565;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  display: block;
+  height: 412px;
+}
+
+.card-wrapper .card-container .card-content-main {
+  padding-inline: 20px;
+}
+
+.card-wrapper .card-container .actions-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+  color: #2B7FFF;
+  cursor: pointer;
+}
+
+.card-wrapper .card-container .select-item {
+  width: 92px;
+}
+
+.card-wrapper .card-container .card-tasks-header {
+  --kdds-c-button-text-color: #6A7282;
+  margin-block-end: 24px;
+  position: relative;
+}
+
+.card-wrapper .card-container .card-tasks-header::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  right: 0;
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #F3F4F6;
+}
+
+.card-wrapper .card-container .card-tasks-header img {
+  cursor: pointer;
+}
+
+.card-wrapper .card-container .card-content-center {
+  text-align: center;
+}
+
+/* Card Wrapper */
+.card-wrapper .card-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10.874px;
+  box-shadow: 0 0.68px 2.039px 0 rgba(0, 0, 0, 0.10), 0 0.68px 1.359px -0.68px rgba(0, 0, 0, 0.10);
+}
+
+/* Tasks Container Styles */
+.tasks-container {
+  position: relative;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .card-wrapper .card-container {
+    height: auto;
+    --kdds-c-card-body-padding-horizontal: 12px;
+    --kdds-c-card-header-padding-vertical: 8px;
+    --kdds-c-card-header-padding-horizontal: 12px;
+    --kdds-c-card-body-padding-bottom: 12px;
+  }
+
+  .card-wrapper .card-container .card-content-main {
+    padding-inline: 0;
+    position: relative;
+  }
+
+  .card-wrapper .card-wrapper {
+    margin-bottom: 12px;
+  }
+}

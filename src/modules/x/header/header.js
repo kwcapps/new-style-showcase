@@ -1,5 +1,5 @@
 import { api } from '@kdcloudjs/kwc';
-import { getImageUrl } from '@/utils/common';
+import { getRemoteUrl } from '@/utils/common';
 import KDMultiLang from '../multiLang/multiLang';
 
 export default class KDHeader extends KDMultiLang {
@@ -15,29 +15,27 @@ export default class KDHeader extends KDMultiLang {
 
     currentTab = '';
     tabs = [];
+    src = ['images/person2.png'];
+    alt = ['avatar'];
 
     handleTabChange = (value) => {
         this.currentTab = value;
     };
 
     get avatarUrl() {
-        return getImageUrl('images/person2.png');
+        return getRemoteUrl('images/person2.png');
     }
 
     get logoUrl() {
-        return getImageUrl('images/logo.svg');
-    }
-
-    get dropDownUrl() {
-        return getImageUrl('images/bottom-arrow.svg');
+        return getRemoteUrl('images/logo.svg');
     }
 
     get natificatUrl() {
-        return getImageUrl('images/bell.svg');
+        return getRemoteUrl('images/bell.svg');
     }
 
     get settingUrl() {
-        return getImageUrl('images/setting.svg');
+        return getRemoteUrl('images/setting.svg');
     }
 
     // 国际化相关词条初始化

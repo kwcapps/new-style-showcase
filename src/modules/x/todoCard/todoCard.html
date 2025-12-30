@@ -1,0 +1,45 @@
+<template>
+    <div class="card-wrapper">
+        <kd-card class="card-container tasks-cards" title={upcomingTasks}>
+            <div slot="actions" class="actions-container">
+                <kd-select class="select-item" options={sortOptions} placeholder="Sort by"></kd-select>
+                <kd-select class="select-item" options={sortOptions} placeholder="Filter"></kd-select>
+            </div>
+            <div class="card-content">
+                <kd-layout pull-to-boundary="small" class="card-tasks-header" horizontal-align="spread"
+                    vertical-align="center">
+                    <kd-layout-item class="card-content-center toogle-button">
+                        <kd-icon icon-name="kdfont-shangyiyue"></kd-icon>
+                    </kd-layout-item>
+                    <template for:each={timeSlots} for:item="time" for:index="index">
+                        <kd-layout-item key={time} class="card-content-center" flexibility="auto">
+                            <kd-button variant="text">{time}</kd-button>
+                        </kd-layout-item>
+                    </template>
+                    <kd-layout-item class="card-content-center toogle-button">
+                        <kd-icon icon-name="kdfont-xiayiyue"></kd-icon>
+                    </kd-layout-item>
+                </kd-layout>
+                <div class="tasks-container">
+                    <kd-layout class="card-content-main">
+                        <kd-layout-item padding="horizontal-small" size="10" xs="24" sm="24" md="10" lg="10"
+                            xl="10" xxl="10" class="card-content-item">
+                            <x-tasks instance-id={instanceId} progress="90" theme="primary" persons={person1}
+                                info={info1}></x-tasks>
+                        </kd-layout-item>
+                        <kd-layout-item padding="horizontal-small" size="6" xs="24" sm="24" md="6" lg="6" xl="6"
+                            xxl="6" class="card-content-item">
+                            <x-tasks instance-id={instanceId} progress="50" theme="normal" persons={person2}
+                                info={info2}></x-tasks>
+                        </kd-layout-item>
+                        <kd-layout-item padding="horizontal-small" size="8" xs="24" sm="24" md="8" lg="8" xl="8"
+                            xxl="8" class="card-content-item">
+                            <x-tasks instance-id={instanceId} progress="30" theme="danger" persons={person3}
+                                info={info3}></x-tasks>
+                        </kd-layout-item>
+                    </kd-layout>
+                </div>
+            </div>
+        </kd-card>
+    </div>
+</template>

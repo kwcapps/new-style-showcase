@@ -1,0 +1,61 @@
+<template>
+    <div class="card-wrapper">
+        <kd-card class="card-container" title={scheduledMeetings}>
+            <div slot="actions" class="actions-container">
+                <kd-button variant="text">More</kd-button>
+                <kd-icon icon-name="kdfont-xiayiyue"></kd-icon>
+            </div>
+            <div>
+                <div class="meeting">
+                    <div class="meeting-header">
+                        <div class="meeting-title">{projectTeamMeeting}</div>
+                        <span class="meeting-actions">⋮</span>
+                    </div>
+                    <div class="meeting-time"><img src={clockUrl} alt="clock"><span
+                            class="text-overflow">09:00 am - 09:30 am</span></div>
+                    <div class="meeting-participants">
+                        <div class="participant-avatars">
+                            <div class="avatar">
+                                <img src="https://picsum.photos/id/1001/100/100" alt="Participant">
+                            </div>
+                            <div class="avatar">
+                                <img src="https://picsum.photos/id/1002/100/100" alt="Participant">
+                            </div>
+                            <div class="avatar">
+                                <img src="https://picsum.photos/id/1003/100/100" alt="Participant">
+                            </div>
+                            <div class="avatar avatar-more">+7</div>
+                        </div>
+                        <div class="clock-msg">
+                            <img src={clockUrl} alt="clock">
+                            <span class="meeting-duration text-overflow">30 Min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="meeting">
+                    <div class="meeting-header">
+                        <div class="meeting-title">{meetingWithClient}</div>
+                        <span class="meeting-actions">⋮</span>
+                    </div>
+                    <div class="meeting-time"><img src={clockUrl} alt="clock"><span
+                            class="text-overflow">08:30 am - 07:00 pm</span></div>
+                    <div class="meeting-participants">
+                        <div class="participant-avatars">
+                            <div class="avatar">
+                                <img src="https://picsum.photos/id/1004/100/100" alt="Participant">
+                            </div>
+                            <div class="avatar">
+                                <img src="https://picsum.photos/id/1005/100/100" alt="Participant">
+                            </div>
+                            <div class="avatar avatar-more">+2</div>
+                        </div>
+                        <div class="clock-msg">
+                            <img src={clockUrl} alt="clock">
+                            <span class="meeting-duration text-overflow">30 Min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </kd-card>
+    </div>
+</template>

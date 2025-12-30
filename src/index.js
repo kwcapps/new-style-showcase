@@ -1,6 +1,6 @@
 import { createElement } from '@kdcloudjs/kwc';
-import { loadStyle } from 'kingdee/platformResourceLoader';
-import { getImageUrl } from './utils/common';
+import { loadStyle } from '@kdcloudjs/kwc-shared-utils/platformResourceLoader';
+import { getRemoteUrl } from './utils/common';
 
 // 连接符
 const CONNECTOR = '__$$__';
@@ -20,8 +20,8 @@ const getInstanceId = (m) => `${m.pageId}${CONNECTOR}${m.key}`;
             this._isDestroyed = false; // 异步加载完成前就可能被销毁
         },
         init: function (props) {
-            loadStyle(document.head, getImageUrl('css/base.css'));
-            loadStyle(document.head, getImageUrl('css/header.css'));
+            loadStyle(document.head, getRemoteUrl('css/base.css'));
+            loadStyle(document.head, getRemoteUrl('css/header.css'));
             const getLangMsg = (value) => window.KDApi.getLangMsg(this.model, value);
             const ctx = { model: this.model, props, getLangMsg };
             ctxMap.set(this.instanceId, ctx);
