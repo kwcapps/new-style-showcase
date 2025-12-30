@@ -65,18 +65,17 @@ export default class KDTasks extends KDMultiLang {
     // 国际化词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.sortBy = getLangMsg('card.sort_by');
-            this.filter = getLangMsg('card.filter');
-            this.clientFeedbackRevisions = getLangMsg('card.client_feedback_revisions');
-            this.clientFeedbackDescription = getLangMsg(this.info.content);
-            this.taskProgress = getLangMsg('card.task_progress');
-            this.designMoodBoard = getLangMsg('card.design_mood_board');
-            this.designMoodBoardDescription = getLangMsg('card.design_mood_board_description');
-            this.uiTweaks = getLangMsg('card.ui_tweaks');
-            this.uiTweaksDescription = getLangMsg('card.ui_tweaks_description');
-            this.description = getLangMsg('card.description');
+        if (this.getLangMsg) {
+            this.sortBy = this.getLangMsg('card.sort_by');
+            this.filter = this.getLangMsg('card.filter');
+            this.clientFeedbackRevisions = this.getLangMsg('card.client_feedback_revisions');
+            this.clientFeedbackDescription = this.getLangMsg(this.info.content);
+            this.taskProgress = this.getLangMsg('card.task_progress');
+            this.designMoodBoard = this.getLangMsg('card.design_mood_board');
+            this.designMoodBoardDescription = this.getLangMsg('card.design_mood_board_description');
+            this.uiTweaks = this.getLangMsg('card.ui_tweaks');
+            this.uiTweaksDescription = this.getLangMsg('card.ui_tweaks_description');
+            this.description = this.getLangMsg('card.description');
         }
     }
 }

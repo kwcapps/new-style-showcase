@@ -18,11 +18,10 @@ export default class KDScheduleCard extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.scheduledMeetings = getLangMsg('card.scheduled_meetings');
-            this.projectTeamMeeting = getLangMsg('card.project_team_meeting');
-            this.meetingWithClient = getLangMsg('card.meeting_with_client');
+        if (this.getLangMsg) {
+            this.scheduledMeetings = this.getLangMsg('card.scheduled_meetings');
+            this.projectTeamMeeting = this.getLangMsg('card.project_team_meeting');
+            this.meetingWithClient = this.getLangMsg('card.meeting_with_client');
         }
     }
 }

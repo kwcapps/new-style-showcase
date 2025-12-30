@@ -37,9 +37,8 @@ export default class KDTodoCard extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.upcomingTasks = getLangMsg('card.upcoming_tasks');
+        if (this.getLangMsg) {
+            this.upcomingTasks = this.getLangMsg('card.upcoming_tasks');
         }
     }
 }

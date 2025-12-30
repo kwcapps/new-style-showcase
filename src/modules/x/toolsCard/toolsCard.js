@@ -67,18 +67,17 @@ export default class KDToolsCard extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.commonTools = getLangMsg('card.common_tools');
-            this.more = getLangMsg('card.more');
-            this.hiGoodMorning = getLangMsg('card.hi_good_morning');
-            this.agentIntro = getLangMsg('card.agent_intro');
-            this.businessTravel = getLangMsg('card.business_travel');
-            this.myTeam = getLangMsg('card.my_team');
-            this.leaveApplication = getLangMsg('card.leave_application');
-            this.performance = getLangMsg('card.performance');
-            this.learningDocuments = getLangMsg('card.learning_documents');
-            this.personalInformation = getLangMsg('card.personal_information');
+        if (this.getLangMsg) {
+            this.commonTools = this.getLangMsg('card.common_tools');
+            this.more = this.getLangMsg('card.more');
+            this.hiGoodMorning = this.getLangMsg('card.hi_good_morning');
+            this.agentIntro = this.getLangMsg('card.agent_intro');
+            this.businessTravel = this.getLangMsg('card.business_travel');
+            this.myTeam = this.getLangMsg('card.my_team');
+            this.leaveApplication = this.getLangMsg('card.leave_application');
+            this.performance = this.getLangMsg('card.performance');
+            this.learningDocuments = this.getLangMsg('card.learning_documents');
+            this.personalInformation = this.getLangMsg('card.personal_information');
         }
     }
 }

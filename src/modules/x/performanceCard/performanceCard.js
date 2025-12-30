@@ -22,11 +22,10 @@ export default class KDPerformanceCard extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.performance = getLangMsg('card.performance');
-            this.tasksCompleted = getLangMsg('card.tasks_completed');
-            this.tasksInProgress = getLangMsg('card.tasks_in_progress');
+        if (this.getLangMsg) {
+            this.performance = this.getLangMsg('card.performance');
+            this.tasksCompleted = this.getLangMsg('card.tasks_completed');
+            this.tasksInProgress = this.getLangMsg('card.tasks_in_progress');
         }
     }
 }

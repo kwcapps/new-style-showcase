@@ -41,14 +41,13 @@ export default class KDHeader extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.tabLabel1 = getLangMsg('header.my_workbench');
-            this.tabLabel2 = getLangMsg('header.agent_development_platform');
-            this.tabLabel3 = getLangMsg('header.chatai_home_page');
-            this.tabLabel4 = getLangMsg('header.custom_development_platform');
-            this.tabLabel5 = getLangMsg('header.data_analysis');
-            this.role = getLangMsg('header.role');
+        if (this.getLangMsg) {
+            this.tabLabel1 = this.getLangMsg('header.my_workbench');
+            this.tabLabel2 = this.getLangMsg('header.agent_development_platform');
+            this.tabLabel3 = this.getLangMsg('header.chatai_home_page');
+            this.tabLabel4 = this.getLangMsg('header.custom_development_platform');
+            this.tabLabel5 = this.getLangMsg('header.data_analysis');
+            this.role = this.getLangMsg('header.role');
             this.tabs = (new Array(5).fill('a')).map((item, index) => ({
                 label: this[`tabLabel${index + 1}`],
                 value: this[`tabLabel${index + 1}`]

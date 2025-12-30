@@ -14,12 +14,11 @@ export default class KDNewsCard extends KDMultiLang {
     // 国际化相关词条初始化
     connectedCallback() {
         super.connectedCallback();
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.newsUpdates = getLangMsg('card.news_updates');
-            this.kwcLiveAnnouncement = getLangMsg('card.kwc_live_announcement');
-            this.enterpriseComprehensiveTraining = getLangMsg('card.enterprise_comprehensive_training');
-            this.understandingEnvironmentalImpact = getLangMsg('card.understanding_environmental_impact');
+        if (this.getLangMsg) {
+            this.newsUpdates = this.getLangMsg('card.news_updates');
+            this.kwcLiveAnnouncement = this.getLangMsg('card.kwc_live_announcement');
+            this.enterpriseComprehensiveTraining = this.getLangMsg('card.enterprise_comprehensive_training');
+            this.understandingEnvironmentalImpact = this.getLangMsg('card.understanding_environmental_impact');
         }
     }
 }

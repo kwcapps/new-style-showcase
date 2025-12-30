@@ -3,9 +3,7 @@ import { getRemoteUrl } from '@/utils/common';
 import KDMultiLang from '../multiLang/multiLang.js';
 
 export default class KDSearchbar extends KDMultiLang {
-    @track isMobile = false; // TODO：待优化
-
-
+    @track isMobile = false;
     @api instanceId;
     placeholder = 'Intelligent service matching based on your needs';
 
@@ -21,9 +19,8 @@ export default class KDSearchbar extends KDMultiLang {
             this.isMobile = window.innerWidth < 768;
         });
 
-        if (this.ctx) {
-            const { getLangMsg } = this.ctx;
-            this.placeholder = getLangMsg('search.intelligent_service_matching');
+        if (this.getLangMsg) {
+            this.placeholder = this.getLangMsg('search.intelligent_service_matching');
         }
     }
 
